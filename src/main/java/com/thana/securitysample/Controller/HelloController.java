@@ -9,6 +9,6 @@ public class HelloController {
 
     @GetMapping("/")
     public String greet(HttpServletRequest request) {
-        return "hello " + request.getSession().getId();
+        return "hello 01" + request.getSession().getId();
     }
 }
